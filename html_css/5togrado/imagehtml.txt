@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página 2 - Imágenes de Pachita</title>
+    <link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body>
+    <header id="header">
+        <h1>Imágenes relacionadas con Pachita</h1>
+        <ul class="navBar">
+            <li><a href="../../weblayout.html">Página 1</a></li>
+            <li><a href="image.html" class="active">Página 2</a></li>
+            <li><a href="../htmlFiles/table.html">Página 3</a></li>
+        </ul>
+    </header>
+
+    <div class="flex-container">
+
+        <h2>Galería</h2>
+
+        <p>Estas imágenes representan elementos históricos y culturales relacionados con Bárbara Guerrero (Pachita) y su contexto.</p>
+
+        <div class="gallery">
+
+            <div class="img-card">
+                <img src="../../img/pachita1.jpg" alt="Pachita retrato">
+                <p>Retrato artístico de Pachita.</p>
+            </div>
+
+            <div class="img-card">
+                <img src="../../img/pachita2.jpg" alt="Lugar donde realizaba cirugías">
+                <p>Espacio donde se dice que realizaba sus cirugías psíquicas.</p>
+            </div>
+
+            <div class="img-card">
+                <img src="../../img/pachita3.jpg" alt="Referencias históricas">
+                <p>Documentación histórica relacionada con sus prácticas.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
